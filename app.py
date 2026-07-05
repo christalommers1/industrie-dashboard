@@ -7,7 +7,7 @@ from streamlit_folium import st_folium
 
 # ===== DATABASE =====
 
-password = quote_plus("npg_40lMfYqSabJZ")
+password = quote_plus(st.secrets["DB_PASSWORD"])
 
 engine = create_engine(
     f"postgresql+psycopg2://neondb_owner:{password}@ep-twilight-queen-asm0waua-pooler.c-4.eu-central-1.aws.neon.tech/neondb?sslmode=require"
